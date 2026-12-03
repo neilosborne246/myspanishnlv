@@ -47,7 +47,7 @@ I need you to build a single-page homepage (index.html) for a new website. I'll 
 - **Accessibility**: skip link, aria-labelledby on sections, role="list" where appropriate, prefers-reduced-motion media query.
 - **Responsive**: mobile-first grid collapses, nav becomes hamburger at 900px.
 - Dashboard links go to: `dashboard.platinumlegalspain.com/[product-slug]`
-- Contact email: `hola@myspanishvisa.com`
+- Contact email: `hola@myspanishnlv.com`
 
 ### What I need to provide you
 
