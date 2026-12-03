@@ -190,7 +190,7 @@ MOBILE_MENU_HTML = """<div class="mobile-menu" id="mobileMenu" aria-label="Navig
   <a href="/contact/">Contact</a>
   <div class="mobile-menu-bottom">
     <a href="https://dashboard.platinumlegalspain.com/nlv" class="mobile-menu-pill pill-red" rel="noopener">Start Application &#x2192;</a>
-    <a href="mailto:hola@myspanishvisa.com" class="mobile-menu-pill pill-outline">Email Us</a>
+    <a href="mailto:hola@myspanishnlv.com" class="mobile-menu-pill pill-outline">Email Us</a>
     <p class="mm-label">Other Visa Types</p>
     <a href="https://myspanishstudentvisa.com" class="mobile-menu-pill pill-yellow" rel="noopener">Student Visa</a>
     <a href="https://myspanishdnv.com" class="mobile-menu-pill pill-yellow" rel="noopener">Digital Nomad Visa</a>
@@ -205,7 +205,7 @@ FOOTER_HTML = """<footer>
         <img src="/assets/logo-horizontal-light.png" alt="My Spanish NLV" class="footer-logo-img" />
       </div>
       <p class="footer-tagline">Spain&#x27;s Non-Lucrative Visa &mdash; apply online with our immigration specialists at Platinum Legal Spain.</p>
-      <p class="footer-email"><a href="mailto:hola@myspanishvisa.com">hola@myspanishvisa.com</a></p>
+      <p class="footer-email"><a href="mailto:hola@myspanishnlv.com">hola@myspanishnlv.com</a></p>
     </div>
     <div class="footer-col">
       <p class="footer-heading">NLV Guide</p>
@@ -255,7 +255,7 @@ FOOTER_HTML = """<footer>
 
 MOBILE_BAR_HTML = """<div class="mobile-bar">
   <a href="https://dashboard.platinumlegalspain.com/nlv" class="bar-apply">Start Application &#x2192;</a>
-  <a href="mailto:hola@myspanishvisa.com" class="bar-contact">Contact Us</a>
+  <a href="mailto:hola@myspanishnlv.com" class="bar-contact">Contact Us</a>
 </div>"""
 
 JS_HTML = """<script>
