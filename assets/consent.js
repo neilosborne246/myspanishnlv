@@ -340,9 +340,16 @@
     var xo = XMLHttpRequest.prototype.open, xs = XMLHttpRequest.prototype.send;
     XMLHttpRequest.prototype.open = function (m, u) { this.__msnlvBlocked = blocked(u); return xo.apply(this, arguments); };
     XMLHttpRequest.prototype.send = function () { if (this.__msnlvBlocked) return; return xs.apply(this, arguments); };
-    var src = Object.getOwnPropertyDescriptor(HTMLImageElement.prototype, "src");
-    if (src && src.set) Object.defineProperty(HTMLImageElement.prototype, "src", { configurable: true, enumerable: src.enumerable,
-      get: src.get, set: function (v) { if (blocked(v)) return; src.set.call(this, v); } });
+    [w.HTMLImageElement, w.HTMLScriptElement, w.HTMLIFrameElement].forEach(function (C) {   // el.src = hit URL
+      var src = C && Object.getOwnPropertyDescriptor(C.prototype, "src");
+      if (src && src.set) Object.defineProperty(C.prototype, "src", { configurable: true, enumerable: src.enumerable,
+        get: src.get, set: function (v) { if (blocked(v)) return; src.set.call(this, v); } });
+    });
+    var sa = Element.prototype.setAttribute;                  // el.setAttribute("src", hit URL)
+    Element.prototype.setAttribute = function (n, v) {
+      if (String(n).toLowerCase() === "src" && /^(IMG|SCRIPT|IFRAME)$/.test(this.tagName) && blocked(v)) return;
+      return sa.apply(this, arguments);
+    };
   }
   function disableGA() {
     w.__msnlvGA = false;
