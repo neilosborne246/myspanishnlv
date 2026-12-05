@@ -175,7 +175,7 @@ NAV_HTML = """<nav class="site-nav" aria-label="Site navigation">
     <li><a href="/application-process/">Process</a></li>
     <li><a href="/faq/">FAQ</a></li>
     <li><a href="/blog/">Guides</a></li>
-    <li><a href="https://dashboard.platinumlegalspain.com/nlv" class="nav-cta" rel="noopener">Start Application</a></li>
+    <li><a href="https://dashboard.myspanishvisa.com/nlv" class="nav-cta" rel="noopener">Start Application</a></li>
   </ul>
 </nav>"""
 
@@ -189,7 +189,7 @@ MOBILE_MENU_HTML = """<div class="mobile-menu" id="mobileMenu" aria-label="Navig
   <a href="/blog/">Guides</a>
   <a href="/contact/">Contact</a>
   <div class="mobile-menu-bottom">
-    <a href="https://dashboard.platinumlegalspain.com/nlv" class="mobile-menu-pill pill-red" rel="noopener">Start Application &#x2192;</a>
+    <a href="https://dashboard.myspanishvisa.com/nlv" class="mobile-menu-pill pill-red" rel="noopener">Start Application &#x2192;</a>
     <a href="mailto:hola@myspanishvisa.com" class="mobile-menu-pill pill-outline">Email Us</a>
     <p class="mm-label">Other Visa Types</p>
     <a href="https://myspanishstudentvisa.com" class="mobile-menu-pill pill-yellow" rel="noopener">Student Visa</a>
@@ -230,7 +230,7 @@ FOOTER_HTML = """<footer>
       <ul class="footer-list">
         <li><a href="https://spanish-healthinsurance.com" rel="noopener">Spanish Health Insurance</a></li>
         <li><a href="https://247expatinsurance.com" rel="noopener">247 Expat Insurance</a></li>
-        <li><a href="https://dashboard.platinumlegalspain.com/nlv" rel="noopener">Start Application</a></li>
+        <li><a href="https://dashboard.myspanishvisa.com/nlv" rel="noopener">Start Application</a></li>
       </ul>
     </div>
     <div class="footer-col">
@@ -254,7 +254,7 @@ FOOTER_HTML = """<footer>
 </footer>"""
 
 MOBILE_BAR_HTML = """<div class="mobile-bar">
-  <a href="https://dashboard.platinumlegalspain.com/nlv" class="bar-apply">Start Application &#x2192;</a>
+  <a href="https://dashboard.myspanishvisa.com/nlv" class="bar-apply">Start Application &#x2192;</a>
   <a href="mailto:hola@myspanishvisa.com" class="bar-contact">Contact Us</a>
 </div>"""
 
@@ -302,7 +302,7 @@ SIDEBAR_HTML = """<aside class="sidebar">
   <div class="sidebar-cta">
     <h4>Ready to Apply?</h4>
     <p>Our immigration specialists handle your full NLV application end to end.</p>
-    <a href="https://dashboard.platinumlegalspain.com/nlv">Start Your Application</a>
+    <a href="https://dashboard.myspanishvisa.com/nlv">Start Your Application</a>
   </div>
 </aside>"""
 
@@ -491,7 +491,7 @@ def build_page(title, description, badge, h1_text, slug, article_content, faq_ht
     <span class="page-hero-badge">{esc_badge}</span>
     <h1>{clean_h1}</h1>
     <div class="hero-actions">
-      <a class="btn-primary" href="https://dashboard.platinumlegalspain.com/nlv" rel="noopener">Start Your Application</a>
+      <a class="btn-primary" href="https://dashboard.myspanishvisa.com/nlv" rel="noopener">Start Your Application</a>
       <a class="btn-outline" href="/blog/">&#x2190; All Guides</a>
     </div>
   </div>
@@ -504,7 +504,7 @@ def build_page(title, description, badge, h1_text, slug, article_content, faq_ht
         {article_content}
         {faq_section}
         <div style="margin-top:2.5rem;padding:1.5rem;background:var(--cream);border-radius:var(--r-md);">
-          <p style="font-size:.9rem;color:var(--grey-600);"><strong>Need expert help with your Spain NLV?</strong> Our immigration specialists at <a href="https://dashboard.platinumlegalspain.com/nlv">My Spanish NLV</a> handle your full application end to end. <a href="/pricing/">See our pricing</a> or <a href="https://dashboard.platinumlegalspain.com/nlv">start your application today</a>.</p>
+          <p style="font-size:.9rem;color:var(--grey-600);"><strong>Need expert help with your Spain NLV?</strong> Our immigration specialists at <a href="https://dashboard.myspanishvisa.com/nlv">My Spanish NLV</a> handle your full application end to end. <a href="/pricing/">See our pricing</a> or <a href="https://dashboard.myspanishvisa.com/nlv">start your application today</a>.</p>
         </div>
       </article>
       {SIDEBAR_HTML}
@@ -518,8 +518,8 @@ def build_page(title, description, badge, h1_text, slug, article_content, faq_ht
       <h2>Ready to get started?</h2>
       <p>Take our free eligibility quiz, book a free call, or dive straight in. Our qualified immigration specialists handle your full NLV application end to end.</p>
       <div style="display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;margin-top:0.5rem;">
-        <a class="btn-white" href="https://dashboard.platinumlegalspain.com/nlv" rel="noopener">Free Eligibility Quiz &#x2192;</a>
-        <a style="display:inline-flex;align-items:center;background:transparent;color:#fff;padding:.85rem 2rem;border-radius:40px;font-weight:600;font-size:1rem;text-decoration:none;border:2px solid rgba(255,255,255,.5);" href="https://dashboard.platinumlegalspain.com/nlv" rel="noopener">Book a Free Call</a>
+        <a class="btn-white" href="https://dashboard.myspanishvisa.com/nlv" rel="noopener">Free Eligibility Quiz &#x2192;</a>
+        <a style="display:inline-flex;align-items:center;background:transparent;color:#fff;padding:.85rem 2rem;border-radius:40px;font-weight:600;font-size:1rem;text-decoration:none;border:2px solid rgba(255,255,255,.5);" href="https://dashboard.myspanishvisa.com/nlv" rel="noopener">Book a Free Call</a>
       </div>
       <p style="margin-top:1.25rem;font-size:.88rem;opacity:.75;">Already have an account? <a href="https://dashboard.platinumlegalspain.com" style="color:#fff;font-weight:600;text-decoration:underline;" rel="noopener">Log in to your dashboard 24/7 &#x2192;</a></p>
     </div>

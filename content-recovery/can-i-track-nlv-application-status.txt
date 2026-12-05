@@ -33,7 +33,7 @@ MAIN CONTENT:
 <section class="content-section light-section">
       <h2 class="section-title">What Application Tracking Is Actually Available for Your NLV?</h2>
       <div class="section-body">
-        <p>Understanding what tracking options genuinely exist — and what does not exist — helps you manage the waiting period without unnecessary anxiety. If you applied through our managed service, you have access to your personal case dashboard at dashboard.platinumlegalspain.com/nlv . Your case manager updates this dashboard as your application progresses — through document preparation, consulate appointment booking, appointment completion, and into the processing period.</p>
+        <p>Understanding what tracking options genuinely exist — and what does not exist — helps you manage the waiting period without unnecessary anxiety. If you applied through our managed service, you have access to your personal case dashboard at dashboard.myspanishvisa.com/nlv . Your case manager updates this dashboard as your application progresses — through document preparation, consulate appointment booking, appointment completion, and into the processing period.</p>
       </div>
     </section>
     <section class="content-section dark-section">
