@@ -5,8 +5,8 @@
  * 1. Source tags: adds non-personal UTM parameters so SHI can see which myspanishnlv page sent the
  *    visitor. Existing query parameters and #fragments are kept; links that already carry any utm_*
  *    parameter are left untouched, so tags are never duplicated.
- * 2. Click events: sent to GA4 ONLY when the visitor has accepted analytics cookies in CookieYes
- *    (getCkyConsent().categories.analytics === true). No consent, or no answer yet, means no event.
+ * 2. Click events: sent to GA4 ONLY when the visitor has accepted analytics cookies in the site's
+ *    cookie banner (window.msnlvConsent.has('analytics')). No consent, or no answer yet, means no event.
  *    - insurance_quote_click  -> links whose visible text is a quote call to action, or that carry
  *                                data-ins-quote (translated pages, where the text is not English)
  *    - insurance_link_click   -> any other SHI link, with destination_type "product" or "guide"
@@ -38,9 +38,7 @@
 
   function analyticsAllowed() {
     try {
-      if (typeof window.getCkyConsent !== 'function') return false;
-      var c = window.getCkyConsent();
-      return !!(c && c.categories && c.categories.analytics === true);
+      return !!(window.msnlvConsent && window.msnlvConsent.has('analytics'));
     } catch (e) {
       return false;
     }

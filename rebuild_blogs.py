@@ -21,7 +21,11 @@ SKIP_FILES = {
     'TEMPLATE-NLV-BLOG-POST.html', 'index.html'
 }
 
-COOKIEYES = '<script id="cookieyes" type="text/javascript" src="https://cdn-cookieyes.com/client_data/78271008c96df6c735efd415cdea6100/script.js"></script>'
+# Own cookie banner (5 Dec 2026: CookieYes removed). Consent Mode v2 default stub, then /assets/consent.js, which loads
+# Google Analytics only after analytics consent. Same snippet as every other page.
+CONSENT = ('<script>window.dataLayer=window.dataLayer||[];function gtag(){if(arguments[0]===\'consent\'||window.__msnlvGA)dataLayer.push(arguments);}'
+           'gtag(\'consent\',\'default\',{ad_storage:\'denied\',ad_user_data:\'denied\',ad_personalization:\'denied\',analytics_storage:\'denied\'});</script>\n'
+           '<script src="/assets/consent.js?v=20261205" defer></script>')
 
 CSS = """:root{--navy:#0c1930;--navy-mid:#1a3a5c;--red:#be0011;--yellow:#facf39;--cream:#f8f7f4;--white:#ffffff;--grey-100:#f0eff0;--grey-300:#c8c8cc;--grey-600:#6b6b72;--ff-display:'Bricolage Grotesque',sans-serif;--ff-body:'Inter',sans-serif;--r-sm:6px;--r-md:12px;--r-lg:20px;--r-pill:40px;--shadow-sm:0 2px 8px rgba(0,0,0,.08);--max-w:1140px;--nav-h:130px;}
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
@@ -480,7 +484,7 @@ def build_page(title, description, badge, h1_text, slug, article_content, faq_ht
 ]}}
 </script>
 <style>{CSS}</style>
-{COOKIEYES}
+{CONSENT}
 </head>
 <body>
 {NAV_HTML}
