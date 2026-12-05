@@ -372,7 +372,7 @@
   function apply(r) { if (r && r.analytics) enableGA(); else disableGA(); }
 
   /* ---------- UI ---------- */
-  var CSS = ".msnlv-cc{font-family:'Inter',system-ui,-apple-system,sans-serif;color:#1a1a1a;text-align:start} .msnlv-cc [hidden]{display:none!important} .msnlv-cc__banner{position:fixed;inset-inline-end:16px;bottom:16px;z-index:10000;width:min(420px,calc(100vw - 32px));max-height:calc(100vh - 32px);overflow:auto;background:#fff;border-radius:14px;border-top:4px solid #be0011;box-shadow:0 12px 40px rgba(12,25,48,.28);padding:18px 18px 16px;box-sizing:border-box} .msnlv-cc__title{font-family:'Bricolage Grotesque','Inter',system-ui,sans-serif;font-size:1.08rem;line-height:1.3;margin:0 0 8px;color:#0c1930;font-weight:700} .msnlv-cc__desc{font-size:.9rem;line-height:1.55;margin:0 0 14px;color:#1a1a1a} .msnlv-cc a{color:#be0011;font-weight:600;text-decoration:underline;text-underline-offset:2px} .msnlv-cc__en{font-size:.82rem;color:#5a6478;white-space:nowrap} .msnlv-cc__btns{display:flex;flex-direction:column;gap:8px} .msnlv-cc__row{display:grid;grid-template-columns:1fr 1fr;gap:8px} .msnlv-cc__btn{font:inherit;font-size:1rem;font-weight:700;line-height:1.2;min-height:48px;padding:.65em .8em;border-radius:10px;border:2px solid #0c1930;cursor:pointer;width:100%;white-space:normal;box-sizing:border-box} .msnlv-cc__btn--accept{background:#0c1930;color:#fff} .msnlv-cc__btn--accept:hover{background:#1a3a5c;border-color:#1a3a5c} .msnlv-cc__btn--reject,.msnlv-cc__btn--settings{background:#fff;color:#0c1930} .msnlv-cc__btn--reject:hover,.msnlv-cc__btn--settings:hover{background:#f8f7f4} .msnlv-cc__btn:focus-visible,.msnlv-cc__close:focus-visible,.msnlv-cc a:focus-visible,.msnlv-cc__switch input:focus-visible+span,.msnlv-cc-link:focus-visible{outline:3px solid #facf39;outline-offset:2px;box-shadow:0 0 0 5px #0c1930} .msnlv-cc__overlay{position:fixed;inset:0;z-index:10001;background:rgba(12,25,48,.55)} .msnlv-cc__panel{position:fixed;z-index:10002;left:50%;top:50%;transform:translate(-50%,-50%);width:min(560px,calc(100vw - 32px));max-height:calc(100vh - 32px);display:flex;flex-direction:column;background:#fff;border-radius:14px;border-top:4px solid #be0011;box-shadow:0 16px 48px rgba(12,25,48,.32);box-sizing:border-box} .msnlv-cc__phead{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 18px 8px} .msnlv-cc__phead .msnlv-cc__title{margin:0} .msnlv-cc__close{min-width:44px;min-height:44px;border:0;background:transparent;font-size:1.7rem;line-height:1;color:#0c1930;cursor:pointer;border-radius:8px} .msnlv-cc__pbody{overflow:auto;padding:0 18px} .msnlv-cc__cat{border:1px solid #dce3ed;border-radius:8px;padding:12px 14px;margin:0 0 10px;background:#f8f7f4} .msnlv-cc__cat p{font-size:.86rem;line-height:1.5;margin:6px 0 0;color:#1a1a1a} .msnlv-cc__cathead{display:flex;align-items:center;justify-content:space-between;gap:12px} .msnlv-cc__cathead h3{font-size:.98rem;margin:0;color:#0c1930} .msnlv-cc__switch{position:relative;display:inline-block;width:52px;height:28px;flex:0 0 auto;cursor:pointer} .msnlv-cc__switch input{position:absolute;inset:0;z-index:1;opacity:0;margin:0;cursor:pointer;width:100%;height:100%} .msnlv-cc__switch span{position:absolute;inset:0;border-radius:999px;background:#6b7785;transition:background .15s} .msnlv-cc__switch span::after{content:\"\";position:absolute;top:3px;inset-inline-start:3px;width:22px;height:22px;border-radius:50%;background:#fff;transition:transform .15s} .msnlv-cc__switch input:checked+span{background:#be0011} .msnlv-cc__switch input:checked+span::after{transform:translateX(24px)} .msnlv-cc[dir=\"rtl\"] .msnlv-cc__switch input:checked+span::after{transform:translateX(-24px)} .msnlv-cc__btns--panel{padding:12px 18px 16px;border-top:1px solid #dce3ed} .msnlv-cc__toast{position:fixed;left:16px;right:16px;margin:0 auto;width:fit-content;bottom:16px;z-index:10003;max-width:520px;background:#0c1930;color:#fff;border:2px solid #facf39;border-radius:12px;padding:12px 16px;font-size:.92rem;line-height:1.45;box-shadow:0 10px 30px rgba(12,25,48,.3);display:none} .msnlv-cc__toast.is-on{display:block} html.msnlv-cc-lock,html.msnlv-cc-lock body{overflow:hidden} .msnlv-cc-link{background:none;border:0;padding:0;margin:0;font:inherit;color:inherit;cursor:pointer;text-decoration:none;text-align:start} .msnlv-cc-link:hover{text-decoration:underline} .msnlv-cc-link--float{position:fixed;inset-inline-start:12px;bottom:12px;z-index:9999;background:#0c1930;color:#fff;font-size:.85rem;padding:8px 12px;border-radius:999px;font-family:'Inter',system-ui,sans-serif} @media(max-width:640px){ .msnlv-cc__banner{left:8px;right:8px;bottom:8px;width:auto;padding:14px 14px 12px} .msnlv-cc__title{font-size:1rem} .msnlv-cc__desc{font-size:.86rem;line-height:1.5;margin-bottom:12px} .msnlv-cc__panel{top:auto;bottom:0;left:0;transform:none;width:100%;max-height:92vh;border-radius:14px 14px 0 0} .msnlv-cc__toast{bottom:76px} }";
+  var CSS = ".msnlv-cc{font-family:'Inter',system-ui,-apple-system,sans-serif;color:#1a1a1a;text-align:start} .msnlv-cc [hidden]{display:none!important} .msnlv-cc__banner{position:fixed;inset-inline-end:16px;bottom:16px;z-index:10000;width:min(420px,calc(100vw - 32px));max-height:calc(100vh - 32px);overflow:auto;background:#fff;border-radius:14px;border-top:4px solid #be0011;box-shadow:0 12px 40px rgba(12,25,48,.28);padding:18px 18px 16px;box-sizing:border-box} .msnlv-cc__title{font-family:'Bricolage Grotesque','Inter',system-ui,sans-serif;font-size:1.08rem;line-height:1.3;margin:0 0 8px;color:#0c1930;font-weight:700} .msnlv-cc__desc{font-size:.9rem;line-height:1.55;margin:0 0 14px;color:#1a1a1a} .msnlv-cc a{color:#be0011;font-weight:600;text-decoration:underline;text-underline-offset:2px} .msnlv-cc__en{font-size:.82rem;color:#5a6478;white-space:nowrap} .msnlv-cc__btns{display:flex;flex-direction:column;gap:8px} .msnlv-cc__row{display:grid;grid-template-columns:1fr 1fr;gap:8px} .msnlv-cc__btn{font:inherit;font-size:1rem;font-weight:700;line-height:1.2;min-height:48px;padding:.65em .8em;border-radius:10px;border:2px solid #0c1930;cursor:pointer;width:100%;white-space:normal;box-sizing:border-box} .msnlv-cc__btn--accept{background:#0c1930;color:#fff} .msnlv-cc__btn--accept:hover{background:#1a3a5c;border-color:#1a3a5c} .msnlv-cc__btn--reject,.msnlv-cc__btn--settings{background:#fff;color:#0c1930} .msnlv-cc__btn--reject:hover,.msnlv-cc__btn--settings:hover{background:#f8f7f4} .msnlv-cc__btn:focus-visible,.msnlv-cc__close:focus-visible,.msnlv-cc a:focus-visible,.msnlv-cc__switch input:focus-visible+span,.msnlv-cc-link:focus-visible{outline:3px solid #facf39;outline-offset:2px;box-shadow:0 0 0 5px #0c1930} .msnlv-cc__overlay{position:fixed;inset:0;z-index:10001;background:rgba(12,25,48,.55)} .msnlv-cc__panel{position:fixed;z-index:10002;left:50%;top:50%;transform:translate(-50%,-50%);width:min(560px,calc(100vw - 32px));max-height:calc(100vh - 32px);display:flex;flex-direction:column;background:#fff;border-radius:14px;border-top:4px solid #be0011;box-shadow:0 16px 48px rgba(12,25,48,.32);box-sizing:border-box} .msnlv-cc__phead{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 18px 8px} .msnlv-cc__phead .msnlv-cc__title{margin:0} .msnlv-cc__close{min-width:44px;min-height:44px;border:0;background:transparent;font-size:1.7rem;line-height:1;color:#0c1930;cursor:pointer;border-radius:8px} .msnlv-cc__pbody{overflow:auto;padding:0 18px} .msnlv-cc__cat{border:1px solid #dce3ed;border-radius:8px;padding:12px 14px;margin:0 0 10px;background:#f8f7f4} .msnlv-cc__cat p{font-size:.86rem;line-height:1.5;margin:6px 0 0;color:#1a1a1a} .msnlv-cc__cathead{display:flex;align-items:center;justify-content:space-between;gap:12px} .msnlv-cc__cathead h3{font-size:.98rem;margin:0;color:#0c1930} .msnlv-cc__switch{position:relative;display:inline-block;width:52px;height:28px;flex:0 0 auto;cursor:pointer} .msnlv-cc__switch input{position:absolute;inset:0;z-index:1;opacity:0;margin:0;cursor:pointer;width:100%;height:100%} .msnlv-cc__switch span{position:absolute;inset:0;border-radius:999px;background:#6b7785;transition:background .15s} .msnlv-cc__switch span::after{content:\"\";position:absolute;top:3px;inset-inline-start:3px;width:22px;height:22px;border-radius:50%;background:#fff;transition:transform .15s} .msnlv-cc__switch input:checked+span{background:#be0011} .msnlv-cc__switch input:checked+span::after{transform:translateX(24px)} .msnlv-cc[dir=\"rtl\"] .msnlv-cc__switch input:checked+span::after{transform:translateX(-24px)} .msnlv-cc__btns--panel{padding:12px 18px 16px;border-top:1px solid #dce3ed} .msnlv-cc__toast{position:fixed;left:16px;right:16px;margin:0 auto;width:fit-content;bottom:16px;z-index:10003;max-width:520px;background:#0c1930;color:#fff;border:2px solid #facf39;border-radius:12px;padding:12px 16px;font-size:.92rem;line-height:1.45;box-shadow:0 10px 30px rgba(12,25,48,.3);display:none} .msnlv-cc__toast.is-on{display:block} html.msnlv-cc-lock,html.msnlv-cc-lock body{overflow:hidden} .msnlv-cc-link{-webkit-appearance:none;appearance:none;background:none;border:0;border-radius:2px;padding:.2em 0;margin:0;font:inherit;font-family:var(--msnlv-cc-ff,inherit);font-size:var(--msnlv-cc-fs,inherit);font-weight:var(--msnlv-cc-fw,inherit);letter-spacing:var(--msnlv-cc-ls,normal);text-transform:var(--msnlv-cc-tt,none);line-height:inherit;color:var(--msnlv-cc-c,inherit);cursor:pointer;text-decoration:none;text-align:start;vertical-align:baseline;transition:color .2s} .msnlv-cc-link:hover{color:var(--msnlv-cc-hc,var(--msnlv-cc-c,inherit));text-decoration:underline;text-underline-offset:2px} .msnlv-cc-sep{color:var(--msnlv-cc-c,inherit);font-size:var(--msnlv-cc-fs,inherit)} .msnlv-cc-link--float{position:fixed;inset-inline-start:12px;bottom:12px;z-index:9999;background:#0c1930;color:#fff;font-size:.85rem;padding:8px 12px;border-radius:999px;font-family:'Inter',system-ui,sans-serif} .msnlv-cc-link--float:hover{color:#fff} @media(max-width:640px){ .msnlv-cc__banner{left:8px;right:8px;bottom:8px;width:auto;padding:14px 14px 12px} .msnlv-cc__title{font-size:1rem} .msnlv-cc__desc{font-size:.86rem;line-height:1.5;margin-bottom:12px} .msnlv-cc__panel{top:auto;bottom:0;left:0;transform:none;width:100%;max-height:92vh;border-radius:14px 14px 0 0} .msnlv-cc__toast{bottom:76px} }";
   var root, banner, panel, toggle, lastFocus;
 
   function el(html) { var t = d.createElement("div"); t.innerHTML = html.trim(); return t.firstChild; }
@@ -497,12 +497,44 @@
     toastTimer = setTimeout(function () { t.classList.remove("is-on"); t.textContent = ""; }, 6000);
   }
 
-  // Footer control: one "Cookie settings" button next to each footer link to the cookie policy.
+  // Footer control: one "Cookie settings" button per page footer, next to that footer's last link to the cookie policy
+  // (or, where a footer has none, its last link to a /legal/ page).
+  // Footers differ between page templates, and some set no text colour of their own (the control then inherited the dark
+  // body colour on a dark footer). So the control takes its type and colour from the policy link beside it, through CSS
+  // custom properties (an inline colour would block the :hover rule), with a contrast check against the footer background.
+  function ensureStyle() {
+    if (!d.getElementById("msnlv-cc-style")) { var st = d.createElement("style"); st.id = "msnlv-cc-style"; st.textContent = CSS; d.head.appendChild(st); }
+  }
+  function rgb(c) { var m = String(c).match(/rgba?\(([^)]+)\)/); if (!m) return null; var p = m[1].split(/[\s,\/]+/).map(parseFloat); return { r: p[0], g: p[1], b: p[2], a: p.length > 3 && !isNaN(p[3]) ? p[3] : 1 }; }
+  function lum(c) { function f(v) { v /= 255; return v <= 0.03928 ? v / 12.92 : Math.pow((v + 0.055) / 1.055, 2.4); } return 0.2126 * f(c.r) + 0.7152 * f(c.g) + 0.0722 * f(c.b); }
+  function contrast(a, b) { var x = lum(a), y = lum(b); return (Math.max(x, y) + 0.05) / (Math.min(x, y) + 0.05); }
+  function backgroundOf(node) {
+    for (var e = node; e && e.nodeType === 1; e = e.parentElement) { var c = rgb(w.getComputedStyle(e).backgroundColor); if (c && c.a > 0.5) return c; }
+    return { r: 255, g: 255, b: 255, a: 1 };
+  }
+  function matchLink(btn, a) {
+    try {
+      var cs = w.getComputedStyle(a), bg = backgroundOf(a), dark = lum(bg) < 0.2, col = rgb(cs.color), c = cs.color;
+      if (!col || col.a < 1 || contrast(col, bg) < 4.5) c = dark ? "#ffffff" : "#0c1930";   // never less than 4.5:1
+      var v = { "--msnlv-cc-c": c, "--msnlv-cc-hc": dark ? "#ffffff" : "#be0011", "--msnlv-cc-ff": cs.fontFamily, "--msnlv-cc-fs": cs.fontSize,
+                "--msnlv-cc-fw": cs.fontWeight, "--msnlv-cc-ls": cs.letterSpacing, "--msnlv-cc-tt": cs.textTransform };
+      for (var k in v) if (v[k]) btn.style.setProperty(k, v[k]);
+    } catch (e) {}
+  }
   function addFooterControls() {
+    ensureStyle();                                            // also on return visits, when no banner is built
     if (d.querySelector("[data-cookie-settings]")) return;    // the page already has its own control
-    var links = d.querySelectorAll('footer a[href$="cookies-policy.html"]');
-    for (var i = 0; i < links.length; i++) {
-      var a = links[i];
+    var links = d.querySelectorAll('footer a[href$="cookies-policy.html"]'), last = [], foots = [];
+    if (!links.length) links = d.querySelectorAll('footer a[href*="/legal/"]');   // footers without a policy link: next to the last legal link
+    for (var i = 0; i < links.length; i++) {                 // one control per footer: after its last policy link
+      var f = links[i].closest("footer"), up;                  // nested footers (repeated template markup) count as one
+      while (f && f.parentElement && (up = f.parentElement.closest("footer"))) f = up;
+      var j = foots.indexOf(f);
+      if (j < 0) { foots.push(f); last.push(links[i]); } else last[j] = links[i];
+    }
+    var shown = 0;
+    for (i = 0; i < last.length; i++) {
+      var a = last[i];
       var btn = d.createElement("button");
       btn.type = "button"; btn.className = "msnlv-cc-link"; btn.setAttribute("data-cookie-settings", "");
       btn.textContent = T.revisit;
@@ -511,12 +543,17 @@
         var li = d.createElement("li"); li.appendChild(btn); holder.parentNode.insertBefore(li, holder.nextSibling);
       } else {
         var after = a; while (after.nextSibling && after.nextSibling.nodeType === 1 && after.nextSibling.classList && after.nextSibling.classList.contains("lang-tag")) after = after.nextSibling;
-        var sep = d.createTextNode(" · ");
-        after.parentNode.insertBefore(sep, after.nextSibling); sep.parentNode.insertBefore(btn, sep.nextSibling);
+        var disp = w.getComputedStyle(holder).display;
+        if (/flex|grid/.test(disp)) { holder.insertBefore(btn, after.nextSibling); }   // the container already spaces its items
+        else {
+          var sep = d.createElement("span"); sep.className = "msnlv-cc-sep"; sep.setAttribute("aria-hidden", "true"); sep.textContent = " · ";
+          holder.insertBefore(sep, after.nextSibling); holder.insertBefore(btn, sep.nextSibling); matchLink(sep, a);
+        }
       }
+      matchLink(btn, a);
+      var r = btn.getBoundingClientRect(); if (r.width > 0 && r.height > 0) shown++;
     }
-    if (!links.length) {
-      var st = d.getElementById("msnlv-cc-style"); if (!st) { st = d.createElement("style"); st.id = "msnlv-cc-style"; st.textContent = CSS; d.head.appendChild(st); }
+    if (!shown) {                                             // no visible footer legal link at all: floating control instead
       var fb = d.createElement("button");
       fb.type = "button"; fb.className = "msnlv-cc-link msnlv-cc-link--float"; fb.setAttribute("data-cookie-settings", ""); fb.textContent = T.revisit;
       fb.setAttribute("dir", T.dir); fb.setAttribute("lang", T.lang);
