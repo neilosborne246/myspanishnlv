@@ -1,0 +1,67 @@
+/* Locale draft pages only (body.i18n-page). Loaded after site-chrome.css. The logo is never resized here. */
+.i18n-page .i18n-notice{margin-top:.75rem;font-size:.85rem;opacity:.85}
+.i18n-page .light-section .i18n-notice{color:var(--text-muted,#5a6478);opacity:1}
+.i18n-page .lang-tag{display:inline-block;margin-inline-start:.35rem;padding:0 .4rem;border:1px solid currentColor;border-radius:999px;font-size:.7rem;line-height:1.5;opacity:.8;vertical-align:middle}
+.i18n-page .light-section .link-arrow{color:var(--red,#be0011);font-weight:600}
+.i18n-page .light-section .link-arrow:hover{text-decoration:underline}
+.i18n-page .svc-grid .svc-card{display:flex;flex-direction:column}
+.i18n-page .svc-card .svc-cta{margin-top:1rem}
+.i18n-page .svc-card .svc-link{margin-top:auto;padding-top:.75rem}
+.i18n-page .svc-cta .btn-primary{display:inline-block}
+.i18n-page .check-list{list-style:none;padding:0;margin:1rem 0;display:grid;gap:.5rem}
+.i18n-page .check-list li{position:relative;padding-inline-start:1.6rem;line-height:1.55}
+.i18n-page .check-list li::before{content:'✓';position:absolute;inset-inline-start:0;top:0;color:var(--red,#be0011);font-weight:700}
+.i18n-page .dark-section .check-list li::before{color:var(--yellow,#facf39)}
+@media(min-width:768px){.i18n-page .check-list.two-col{grid-template-columns:1fr 1fr;column-gap:2rem}}
+.i18n-page .list-note{margin-top:1rem;font-weight:500}
+.i18n-page .fee-grid{align-items:stretch}
+.i18n-page .fee-single{display:grid;grid-template-columns:minmax(0,560px);justify-content:center}
+.i18n-page .fee-card .fee-total{font-size:2rem;line-height:1.2;margin:.5rem 0 1rem;overflow-wrap:anywhere}
+.i18n-page .fee-note{margin-top:1rem;font-size:.9rem;opacity:.9}
+.i18n-page .fee-separate{max-width:760px;margin:2rem auto 0}
+.i18n-page .fee-separate h3{margin-bottom:.5rem}
+.i18n-page .ins-box{max-width:760px;margin:0 auto}
+.i18n-page .ins-box .hero-actions .btn-primary{color:#fff}
+.i18n-page .income-text{max-width:760px;margin:0 auto;font-size:1.05rem;line-height:1.7}
+.i18n-page .email-line a{font-weight:600;color:var(--yellow,#facf39);overflow-wrap:anywhere}
+.i18n-page .faq-list summary{cursor:pointer}
+/* long words / labels */
+.i18n-page h1,.i18n-page h2,.i18n-page h3,.i18n-page .btn-primary,.i18n-page .btn-secondary,.i18n-page .nav-cta{overflow-wrap:break-word;hyphens:manual}
+.i18n-page .hero-actions a{max-width:100%;text-align:center}
+/* language switcher */
+.lang-switch{position:relative}
+.lang-switch>summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:.35rem;padding:.35rem .6rem;border:1px solid rgba(255,255,255,.35);border-radius:999px;color:#fff;font-size:.85rem;white-space:nowrap}
+.lang-switch>summary::-webkit-details-marker{display:none}
+.lang-switch>summary::after,.lang-switch>summary::before{content:none!important;display:none!important}
+.lang-switch>summary:focus-visible{outline:2px solid var(--yellow,#facf39);outline-offset:2px}
+.lang-switch ul{position:absolute;inset-inline-end:0;top:calc(100% + .4rem);z-index:1200;min-width:12rem;max-height:70vh;overflow:auto;margin:0;padding:.4rem;list-style:none;background:#fff;border-radius:10px;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+.lang-switch ul a{display:block;padding:.45rem .7rem;border-radius:6px;color:#0c1930;font-size:.9rem;text-decoration:none}
+.lang-switch ul a:hover,.lang-switch ul a:focus-visible{background:#f1f1ee;outline:none}
+.lang-switch ul a[aria-current]{font-weight:700;background:#f8f7f4}
+.lang-switch.ls-mobile{display:none;margin-inline-start:auto;margin-inline-end:.5rem}
+/* Translated nav labels are longer than English: keep the existing hamburger menu up to 1700px
+   (English pages switch at 1400px); above that, the full link row fits at the standard logo size. */
+@media(min-width:1401px) and (max-width:1700px){
+  body.i18n-page nav.site-nav ul.nav-links{display:none!important}
+  body.i18n-page nav.site-nav .nav-toggle{display:block!important}
+}
+@media(min-width:1701px){body.i18n-page nav.site-nav ul.nav-links{gap:1.25rem!important}}
+@media(max-width:1700px){.lang-switch.ls-mobile{display:block}.nav-desktop .lang-switch{display:none}}
+@media(max-width:420px){.lang-switch .ls-current{display:none}}
+/* RTL (ar, fa) */
+[dir=rtl] .i18n-page,[dir=rtl] body{text-align:start}
+[dir=rtl] .hero-tag::before{order:2}
+[dir=rtl] .step-number{margin-left:0}
+[dir=rtl] .process-step{flex-direction:row}
+[dir=rtl] .footer-list,[dir=rtl] .milestone-list{padding-right:0}
+[dir=rtl] .link-arrow{unicode-bidi:plaintext}
+/* scripts not covered by the site fonts: system fonts, no extra downloads */
+:lang(ar) body,:lang(ar) h1,:lang(ar) h2,:lang(ar) h3,:lang(ar) .btn-primary{font-family:"Geeza Pro","Segoe UI","Noto Naskh Arabic",Tahoma,sans-serif;letter-spacing:0}
+:lang(fa) body,:lang(fa) h1,:lang(fa) h2,:lang(fa) h3,:lang(fa) .btn-primary{font-family:"Vazirmatn","Segoe UI","Noto Naskh Arabic",Tahoma,sans-serif;letter-spacing:0}
+:lang(zh-CN) body,:lang(zh-CN) h1,:lang(zh-CN) h2,:lang(zh-CN) h3{font-family:"PingFang SC","Microsoft YaHei","Noto Sans SC",sans-serif;letter-spacing:0}
+:lang(zh-TW) body,:lang(zh-TW) h1,:lang(zh-TW) h2,:lang(zh-TW) h3{font-family:"PingFang TC","Microsoft JhengHei","Noto Sans TC",sans-serif;letter-spacing:0}
+:lang(ru) h1,:lang(ru) h2,:lang(ru) h3{font-family:Inter,"Segoe UI",Arial,sans-serif}
+:lang(ar) .hero-tag,:lang(fa) .hero-tag,:lang(zh-CN) .hero-tag,:lang(zh-TW) .hero-tag{text-transform:none;letter-spacing:.05em}
+/* RTL: main.css hides the skip link at left:-9999px, which in RTL makes the page ~10,000px scrollable. */
+[dir=rtl] .skip-link{left:auto;right:auto;inset-inline-start:-9999px}
+[dir=rtl] .skip-link:focus{inset-inline-start:1rem}
