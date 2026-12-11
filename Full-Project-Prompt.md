@@ -134,7 +134,7 @@ PRODUCT: [e.g. Spain NIE Number]
 PRODUCT SLUG: [e.g. /nie — used for dashboard.platinumlegalspain.com/nie]
 RENEWAL SLUG: [if applicable]
 WATERMARK TEXT: [e.g. NIE]
-CONTACT EMAIL: [e.g. hola@myspanishvisa.com]
+CONTACT EMAIL: [e.g. hola@myspanishnlv.com]
 
 TARGET AUDIENCE: [who is this product for — be specific about demographics, life situations, motivations]
 

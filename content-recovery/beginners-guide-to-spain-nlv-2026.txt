@@ -51,7 +51,7 @@ MAIN CONTENT:
     <section class="content-section dark-section">
       <h2 class="section-title">How Much Does the NLV Cost and How Long Does It Take?</h2>
       <div class="section-body">
-        <p>Our managed NLV application service costs €1,499 in total , broken into three staged payments: an initial eligibility and onboarding fee of €400, a document preparation and review fee of €400, and a final submission and legal representation fee of €699. Payments are staged so you are never asked for the full amount upfront. Additional costs to budget for separately: the Spanish consulate visa fee (typically €80–€100), your annual health insurance premium (from approximately €80–€150/month per pe</p>
+        <p>Our managed NLV application service costs €1,499 in total , broken into three staged payments: €400 to start your application (your eligibility assessment and initial call are free before you pay), a document preparation and review fee of €400, and a final submission and legal representation fee of €699. Payments are staged so you are never asked for the full amount upfront. Additional costs to budget for separately: the Spanish consulate visa fee (typically €80–€100), your annual health insurance premium (from approximately €80–€150/month per pe</p>
       </div>
     </section>
     <section class="content-section light-section">
