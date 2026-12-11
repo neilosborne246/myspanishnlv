@@ -35,73 +35,85 @@
   <link rel="stylesheet" href="/assets/main.css?v=6" />
   <style>.life-card{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.09);border-radius:var(--r-lg);overflow:hidden;display:flex;flex-direction:column}.life-card-body{padding:1.75rem;flex:1;display:flex;flex-direction:column;gap:.75rem}.life-card .card-tag{font-size:.7rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--yellow)}.life-card h3{font-family:var(--ff-display);font-size:1.2rem;font-weight:600;color:var(--white);margin:0}.life-card p{font-size:.9rem;color:var(--text-muted-light);line-height:1.6;margin:0;flex:1}.life-card a.card-cta{display:inline-block;margin-top:.75rem;color:var(--white);background:var(--red);padding:.55rem 1.25rem;border-radius:var(--r-pill);font-size:.875rem;font-weight:600;text-decoration:none;transition:background .2s;width:fit-content}.life-card a.card-cta:hover{background:var(--red-deep)}.stat-row{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}.stat-box{text-align:center;padding:1.5rem 1rem;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);border-radius:var(--r-md)}.stat-box .stat-num{font-family:var(--ff-display);font-size:2.2rem;font-weight:700;color:var(--yellow);line-height:1}.stat-box .stat-label{font-size:.8rem;color:var(--text-muted-light);margin-top:.35rem;letter-spacing:.04em}@media (max-width:600px){.stat-row{grid-template-columns:1fr}}</style>
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://myspanishnlv.com/" },
-          { "@type": "ListItem", "position": 2, "name": "Life in Spain", "item": "https://myspanishnlv.com/life-in-spain.html" }
-        ]
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://myspanishnlv.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Life in Spain",
+          "item": "https://myspanishnlv.com/life-in-spain.html"
+        }
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://myspanishnlv.com/life-in-spain.html#webpage",
+      "url": "https://myspanishnlv.com/life-in-spain.html",
+      "name": "Life in Spain on the Non-Lucrative Visa — Practical Guides | My Spanish NLV",
+      "description": "Practical guides for NLV holders — best cities, cost of living, healthcare, and what day-to-day life looks like in Spain.",
+      "isPartOf": {
+        "@id": "https://myspanishnlv.com/#website"
       },
-      {
-        "@type": "WebPage",
-        "@id": "https://myspanishnlv.com/life-in-spain.html#webpage",
-        "url": "https://myspanishnlv.com/life-in-spain.html",
-        "name": "Life in Spain on the Non-Lucrative Visa — Practical Guides | My Spanish NLV",
-        "description": "Practical guides for NLV holders — best cities, cost of living, healthcare, and what day-to-day life looks like in Spain.",
-        "isPartOf": { "@id": "https://myspanishnlv.com/#website" },
-        "inLanguage": "en"
-      },
-      {
-        "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "What is the best city to live in Spain on the NLV?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "There is no single best city — it depends on your lifestyle and priorities. Valencia is often cited as the best value for money: Mediterranean climate, good international connections, a large expat community, and significantly lower costs than Madrid or Barcelona. Málaga is popular for its warm climate and growing English-speaking community. Alicante and the Costa Blanca offer low costs and established British expat networks. Madrid and Barcelona offer culture and cosmopolitan living but at higher prices."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "How much does it cost to live in Spain on a Non-Lucrative Visa?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Costs vary significantly by region and lifestyle. As a rough guide, a couple living comfortably outside the major capitals might spend €2,000–€3,500/month all-in (rent, food, utilities, transport, health insurance, leisure). In smaller cities and coastal towns, comfortable living is achievable on €2,000–€2,500/month for a couple. Madrid and Barcelona are 30–50% more expensive than the national average. Spain remains significantly cheaper than the UK, Switzerland, or the US for a comparable lifestyle."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can NLV holders access Spanish public healthcare?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "NLV holders are required to have private health insurance as a condition of the visa — you are not automatically entitled to Spanish public healthcare. However, once you are registered on the Padrón (the local population register) and have been resident for some time, some regions allow NLV holders to register with the public system for a fee. In practice, most NLV holders continue with their private insurance, which provides excellent care at reasonable cost."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Do I need to speak Spanish to live comfortably in Spain on the NLV?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "You do not need to speak Spanish to live comfortably in most expat-heavy areas of Spain, but some Spanish makes life significantly easier — particularly for dealing with local bureaucracy (Padrón registration, NIE appointments, etc.). In cities like Valencia, Málaga, Alicante, and along the Costa Blanca, English is widely spoken. If you plan to live in a smaller village or rural area, some Spanish becomes more important."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What is the Padrón and why do NLV holders need to register?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "The Padrón (officially the Padrón Municipal de Habitantes) is Spain's local population register — a record of everyone living in each municipality. NLV holders are required to register on the Padrón at their local town hall (Ayuntamiento). Registration unlocks access to local services, is required when applying for your TIE residency card, and is needed for school enrolment, some healthcare access, and various official processes. It is typically straightforward and our specialists can advise on the process."
-            }
+      "inLanguage": "en"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is the best city to live in Spain on the NLV?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "There is no single best city — it depends on your lifestyle and priorities. Valencia offers excellent value: Mediterranean climate, high-quality life, good international connections, and significantly lower costs than Madrid or Barcelona. Málaga is popular for its warm climate and growing English-speaking community. Alicante and the Costa Blanca attract many British and Irish retirees for the established expat networks and affordable property. Our full Best Cities guide covers each region in detail."
           }
-        ]
-      }
-    ]
-  }
-  </script>
+        },
+        {
+          "@type": "Question",
+          "name": "How much does it cost to live in Spain on the NLV?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A couple living comfortably outside Madrid or Barcelona typically spends €2,000–€3,500/month all-in (rent, food, utilities, health insurance, transport, and leisure). In smaller cities and coastal towns, comfortable living is achievable on €2,000–€2,500/month for a couple. Spain remains significantly cheaper than the UK, Switzerland, or the US for a comparable lifestyle. See our full Cost of Living guide ."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I access Spanish public healthcare as an NLV holder?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "NLV holders must have private health insurance as a visa condition. You are not automatically entitled to Spanish public healthcare. However, after at least a year of continuous residence registered on the padrón, residents with no other public cover may be able to join the public system through the paid convenio especial. In practice, most NLV holders use their private insurance throughout their stay — Spain's private healthcare is excellent and the cost is generally affordable. Our Healthcare guide covers your options in full."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need to speak Spanish to live in Spain?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In most expat-heavy areas — the Costa Blanca, Costa del Sol, Valencia, Málaga, Alicante — English is widely spoken and many English-speakers live very comfortably with minimal Spanish. However, some Spanish makes bureaucratic interactions (Padrón registration, NIE appointments, dealing with landlords) much smoother. If you plan to live in a smaller village or rural area, some Spanish becomes more important. Most NLV holders pick up functional Spanish within the first year simply through daily life."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the Padrón and do I have to register?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes — the Padrón Municipal de Habitantes is Spain's local population register and NLV holders are required to register at their local Ayuntamiento (town hall). Registration unlocks access to local services, is required for your TIE card, for school enrolment, and for many official processes. It is free and typically straightforward. Bring your passport, visa sticker or entry stamp, and proof of your Spanish address. Our Empadronamiento guide has full instructions."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
   <link rel="stylesheet" href="/assets/nav-fit.css?v=1" />
   <link rel="stylesheet" href="/assets/site-chrome.css?v=2" />
 </head>
@@ -283,7 +295,7 @@
 
         <details>
             <summary>Can I access Spanish public healthcare as an NLV holder?</summary>
-            <p>NLV holders must have private health insurance as a visa condition. You are not automatically entitled to Spanish public healthcare. However, some regions allow long-term foreign residents who are Padrón-registered to access the public system for a fee. In practice, most NLV holders use their private insurance throughout their stay — Spain's private healthcare is excellent and the cost is generally affordable. Our <a href="/life-in-spain/healthcare-system.html">Healthcare guide</a> covers your options in full.</p>
+            <p>NLV holders must have private health insurance as a visa condition. You are not automatically entitled to Spanish public healthcare. However, after at least a year of continuous residence registered on the padrón, residents with no other public cover may be able to join the public system through the paid convenio especial. In practice, most NLV holders use their private insurance throughout their stay — Spain's private healthcare is excellent and the cost is generally affordable. Our <a href="/life-in-spain/healthcare-system.html">Healthcare guide</a> covers your options in full.</p>
           </details>
 
         <details>

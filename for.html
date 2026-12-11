@@ -35,73 +35,85 @@
   <link rel="stylesheet" href="/assets/main.css?v=6" />
   <style>.persona-card{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.09);border-radius:var(--r-lg);padding:1.75rem;display:flex;flex-direction:column;gap:.75rem}.persona-card .persona-icon{font-size:2.5rem;line-height:1}.persona-card h3{font-family:var(--ff-display);font-size:1.15rem;font-weight:600;color:var(--white);margin:0}.persona-card p{font-size:.9rem;color:var(--text-muted-light);line-height:1.6;margin:0}.persona-card .persona-detail{font-size:.85rem;color:var(--text-muted-light);margin:0}.persona-card .persona-detail strong{color:var(--yellow)}.persona-card a.persona-link{display:inline-block;margin-top:.5rem;color:var(--white);background:var(--red);padding:.55rem 1.25rem;border-radius:var(--r-pill);font-size:.85rem;font-weight:600;text-decoration:none;transition:background .2s}.persona-card a.persona-link:hover{background:var(--red-deep)}.checklist{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:.65rem}.checklist li{display:flex;gap:.75rem;align-items:flex-start;font-size:.95rem;color:var(--text-muted-light)}.checklist li::before{content:'✓';color:#4ade80;font-weight:700;flex-shrink:0;margin-top:.05rem}.light-section .persona-card{background:var(--white);border-color:var(--border-light)}.light-section .persona-card h3{color:var(--navy)}.light-section .persona-card p{color:var(--text-muted)}.light-section .persona-card .persona-detail{color:var(--text-muted)}.light-section .checklist li{color:var(--text-muted)}</style>
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://myspanishnlv.com/" },
-          { "@type": "ListItem", "position": 2, "name": "Who Is It For?", "item": "https://myspanishnlv.com/for.html" }
-        ]
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://myspanishnlv.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Who Is It For?",
+          "item": "https://myspanishnlv.com/for.html"
+        }
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://myspanishnlv.com/for.html#webpage",
+      "url": "https://myspanishnlv.com/for.html",
+      "name": "Spain NLV — Who Is It For? Retirees, Families, FIRE & More | My Spanish NLV",
+      "description": "Is Spain's Non-Lucrative Visa right for your situation? Guides for retirees, early retirees, families, and career sabbaticals.",
+      "isPartOf": {
+        "@id": "https://myspanishnlv.com/#website"
       },
-      {
-        "@type": "WebPage",
-        "@id": "https://myspanishnlv.com/for.html#webpage",
-        "url": "https://myspanishnlv.com/for.html",
-        "name": "Spain NLV — Who Is It For? Retirees, Families, FIRE & More | My Spanish NLV",
-        "description": "Is Spain's Non-Lucrative Visa right for your situation? Guides for retirees, early retirees, families, and career sabbaticals.",
-        "isPartOf": { "@id": "https://myspanishnlv.com/#website" },
-        "inLanguage": "en"
-      },
-      {
-        "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "Can retirees get Spain's Non-Lucrative Visa?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes — retirees are the most common NLV applicants. If you have a state pension, private pension, or a combination of pension and investment income totalling approximately €2,400/month, you can qualify. Both UK State Pension and US Social Security count as qualifying income, and private pensions from company or personal schemes are also accepted. Our managed application service is designed around the documentation retirees typically need to present."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can a whole family apply for Spain's NLV together?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes — families can apply together with one lead applicant. Each additional family member increases the income threshold by approximately €600/month. So a couple needs approximately €3,000/month, a couple with one child approximately €3,600/month, and so on. All family members are included in a single managed application and receive their visas together."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can I use the NLV if I am taking a sabbatical from work?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes — the NLV is suitable for career sabbaticals, provided you have sufficient passive income or savings to meet the income threshold (~€2,400/month) without working during your stay. Rental income, savings drawdown, investment income, or a combination can all qualify. You must not perform any work in Spain during the visa period — including remote work for your current employer."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can FIRE (Financial Independence, Retire Early) people get Spain's NLV?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes — the NLV is very well suited to the FIRE lifestyle. Investment dividends, ETF income, rental income from a property portfolio, and savings drawdowns are all accepted qualifying income sources. If you are living off your investment portfolio and not working, the NLV is your route to Spain. Our early retirees guide covers the specific income evidence needed for FIRE applicants."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Is the NLV suitable for people approaching retirement?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes, but timing matters. The consulate assesses income you are currently receiving, not income you expect to receive in future. If your pension does not start for another two years, you cannot count it now. However, if you have sufficient savings or investment income to bridge the period, our specialists can advise on optimal application timing and how to structure your financial evidence to maximise your chances of approval."
-            }
+      "inLanguage": "en"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can retirees get Spain's Non-Lucrative Visa?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes — retirees are the most common NLV applicants. If you have a state pension, private pension, or a combination of pension and investment income totalling approximately €2,400/month, you can qualify. Both UK State Pension and US Social Security count as qualifying passive income. Our retirees guide covers the specific documents and evidence you need."
           }
-        ]
-      }
-    ]
-  }
-  </script>
+        },
+        {
+          "@type": "Question",
+          "name": "Can families apply for Spain's NLV together?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes — families can apply together with one lead applicant. Each additional family member increases the income threshold by approximately €600/month: a couple needs approximately €3,000/month, a couple with one child approximately €3,600/month, and so on. All family members are included in a single managed application. See our families guide and our family application service ."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I use the NLV to take a sabbatical in Spain?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes — if you have sufficient passive income or savings (~€2,400/month or ~€28,800 in accessible savings for a single applicant), and you will not work during your stay. Sabbatical-takers often use a combination of savings, rental income from a UK or US property, and investment income. You must not work in Spain — including remote work for your current employer. Our sabbatical guide covers how to document this situation."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is the NLV suitable for people following the FIRE movement?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Very much so. The NLV is arguably Spain's best route for FIRE adherents — it allows you to live in Spain full time on investment income, dividends, ETF returns, and savings drawdowns without working. The key is evidencing that your investment income is regular and sustainable over the visa period. Our FIRE guide explains the documentation approach in detail."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I apply for the NLV if I am still employed but planning to retire?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Timing is important here. The consulate assesses income you are currently receiving, not income you plan to receive in future. If you are still employed and your pension has not yet started, you cannot count future pension income now. However, if you have savings or investment income that currently meets the threshold, you may be able to apply now and retire to Spain before your pension starts. Our specialists advise on optimal timing for your specific situation."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
   <link rel="stylesheet" href="/assets/nav-fit.css?v=1" />
   <link rel="stylesheet" href="/assets/site-chrome.css?v=2" />
 </head>

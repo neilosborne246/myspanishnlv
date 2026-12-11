@@ -53,102 +53,124 @@
 
   <!-- JSON-LD STRUCTURED DATA -->
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "BreadcrumbList",
-        "@id": "https://myspanishnlv.com/contact.html#breadcrumb",
-        "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://myspanishnlv.com/" },
-          { "@type": "ListItem", "position": 2, "name": "Contact", "item": "https://myspanishnlv.com/contact.html" }
-        ]
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://myspanishnlv.com/contact.html#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://myspanishnlv.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Contact",
+          "item": "https://myspanishnlv.com/contact.html"
+        }
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://myspanishnlv.com/contact.html#webpage",
+      "url": "https://myspanishnlv.com/contact.html",
+      "name": "Contact My Spanish NLV — Spain Visa Specialist Enquiry",
+      "description": "Contact My Spanish NLV spain visa specialist team. Start your application, email us, or read the FAQ. Reply within 1 business day.",
+      "isPartOf": {
+        "@id": "https://myspanishnlv.com/#website"
       },
-      {
-        "@type": "WebPage",
-        "@id": "https://myspanishnlv.com/contact.html#webpage",
-        "url": "https://myspanishnlv.com/contact.html",
-        "name": "Contact My Spanish NLV — Spain Visa Specialist Enquiry",
-        "description": "Contact My Spanish NLV spain visa specialist team. Start your application, email us, or read the FAQ. Reply within 1 business day.",
-        "isPartOf": { "@id": "https://myspanishnlv.com/#website" },
-        "breadcrumb": { "@id": "https://myspanishnlv.com/contact.html#breadcrumb" },
-        "inLanguage": "en"
+      "breadcrumb": {
+        "@id": "https://myspanishnlv.com/contact.html#breadcrumb"
       },
-      {
-        "@type": "ContactPage",
-        "@id": "https://myspanishnlv.com/contact.html#contactpage",
-        "url": "https://myspanishnlv.com/contact.html",
-        "name": "Contact My Spanish NLV",
-        "description": "Contact My Spanish NLV — a specialist Non-Lucrative Visa service by Platinum Legal Spain.",
-        "isPartOf": { "@id": "https://myspanishnlv.com/#website" },
-        "mainEntity": {
-          "@type": "Organization",
-          "@id": "https://myspanishnlv.com/#organization",
-          "name": "My Spanish NLV",
-          "url": "https://myspanishnlv.com/",
+      "inLanguage": "en"
+    },
+    {
+      "@type": "ContactPage",
+      "@id": "https://myspanishnlv.com/contact.html#contactpage",
+      "url": "https://myspanishnlv.com/contact.html",
+      "name": "Contact My Spanish NLV",
+      "description": "Contact My Spanish NLV — a specialist Non-Lucrative Visa service by Platinum Legal Spain.",
+      "isPartOf": {
+        "@id": "https://myspanishnlv.com/#website"
+      },
+      "mainEntity": {
+        "@type": "Organization",
+        "@id": "https://myspanishnlv.com/#organization",
+        "name": "My Spanish NLV",
+        "url": "https://myspanishnlv.com/",
+        "email": "hola@myspanishnlv.com",
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "contactType": "customer support",
           "email": "hola@myspanishnlv.com",
-          "contactPoint": {
-            "@type": "ContactPoint",
-            "contactType": "customer support",
-            "email": "hola@myspanishnlv.com",
-            "availableLanguage": "English",
-            "hoursAvailable": {
-              "@type": "OpeningHoursSpecification",
-              "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"],
-              "opens": "09:00",
-              "closes": "18:00"
-            }
+          "availableLanguage": "English",
+          "hoursAvailable": {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday"
+            ],
+            "opens": "09:00",
+            "closes": "18:00"
           }
         }
-      },
-      {
-        "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "How quickly will My Spanish NLV respond to my enquiry?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "We reply to all email enquiries within 1 business day. Applications started on the dashboard typically receive a specialist response within 4 business hours. Our team operates Monday to Friday."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Is there a free consultation before I commit to My Spanish NLV?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes. When you start on the dashboard, you complete a short eligibility form and a specialist reviews your situation at no cost and no obligation. We will confirm whether you qualify for the NLV and flag anything that needs attention before you pay anything."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can I call My Spanish NLV directly?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "We operate as an online service and handle all client communication via the dashboard and email. This lets us serve clients across multiple time zones effectively and ensures a clear written record of every piece of advice we give you. Start on the dashboard or email hola@myspanishnlv.com and we will be in touch promptly."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What information should I include in my Spain non lucrative visa enquiry?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "For a faster, more specific response, include: your nationality, current country of residence (which determines your consulate), whether you are applying alone or as a family, approximate monthly passive income or savings, and your target move date to Spain. The more detail you share, the more useful our response will be."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Do I need to visit an office to get started with My Spanish NLV?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "No. Everything up to your consulate appointment happens entirely online via the dashboard. You never need to visit our offices — we serve clients from the UK, USA, Canada, Australia, and beyond without any in-person meetings. Start at dashboard.myspanishvisa.com/nlv."
-            }
-          }
-        ]
       }
-    ]
-  }
-  </script>
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How quickly will you respond to my enquiry?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We reply to all email enquiries within 1 business day, Monday to Friday. Applications started on the dashboard typically receive a specialist response within 4 business hours. Our aim is to give you specific, substantive answers — not holding messages."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is there a free consultation before I commit?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. When you start on the dashboard, you complete a short eligibility form at no cost and no obligation. A specialist reviews your situation and confirms whether you qualify for the NLV — flagging anything that needs attention before you make any payment. There is no charge for this initial assessment."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I call you directly?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We operate as an online service and handle all client communication via the dashboard and email. This allows us to serve clients across multiple time zones effectively, and ensures a clear written record of every piece of advice we provide you. Start on the dashboard or email hola@myspanishnlv.com and we will be in touch promptly."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What information should I include in my Spain NLV enquiry?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "For a faster, more specific response, include: your nationality, current country of residence (which determines your consulate), whether you are applying alone or as a family, approximate monthly passive income or savings (the threshold is approximately €2,400/month for a single applicant), and your target move date. The more detail you share, the more useful our initial response will be."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need to visit an office to get started?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Everything up to your consulate appointment happens entirely online via the dashboard. You never need to visit our offices — we serve clients from the UK, USA, Canada, Australia, and beyond without any in-person meetings. The only in-person step is your consulate appointment in the country where you currently reside. See our how it works page for more detail."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
 
   <style>.contact-card{background:var(--navy-mid);border:1px solid var(--border-dark);border-radius:var(--r-xl);padding:2.5rem;display:flex;flex-direction:column;transition:border-color 0.2s,transform 0.2s}.contact-card:hover{border-color:rgba(250,207,57,0.3);transform:translateY(-3px)}.contact-card-icon{font-size:2.25rem;margin-bottom:1.25rem;display:block}.contact-card h3{font-family:var(--ff-display);font-size:1.25rem;font-weight:600;color:var(--white);margin-bottom:0.75rem}.contact-card p{font-size:0.92rem;color:var(--text-muted-light);line-height:1.7;font-weight:300;flex:1;margin-bottom:2rem}.include-list{list-style:none;margin-top:1.25rem}.include-list li{display:flex;align-items:flex-start;gap:0.75rem;padding:0.7rem 0;border-bottom:1px solid var(--border-light);font-size:0.9rem;color:var(--text-muted)}.include-list li:last-child{border-bottom:none}.include-check{color:var(--red);font-weight:700;font-size:1rem;flex-shrink:0;margin-top:0.05rem}.promise-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;margin-top:3rem}.promise-item{background:rgba(250,207,57,0.07);border:1px solid rgba(250,207,57,0.18);border-radius:var(--r-lg);padding:2rem;display:flex;align-items:flex-start;gap:1.25rem}.promise-icon{font-size:1.75rem;flex-shrink:0}.promise-item h3{font-family:var(--ff-display);font-size:0.95rem;font-weight:600;color:var(--yellow);margin-bottom:0.35rem}.promise-item p{font-size:0.87rem;color:var(--text-muted-light);line-height:1.65;font-weight:300}.locations-bar{display:flex;flex-wrap:wrap;gap:0.75rem;margin-top:2rem}.location-pill{display:inline-flex;align-items:center;gap:0.4rem;background:rgba(255,255,255,0.05);border:1px solid var(--border-dark);border-radius:var(--r-pill);padding:0.4rem 1rem;font-size:0.82rem;color:var(--text-muted-light)}@media (max-width:900px){.promise-grid{grid-template-columns:1fr}}</style>
   <link rel="stylesheet" href="/assets/nav-fit.css?v=1" />

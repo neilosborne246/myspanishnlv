@@ -35,103 +35,123 @@
   <link rel="stylesheet" href="/assets/main.css?v=6" />
   <style>.service-card{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.09);border-radius:var(--r-lg);padding:2rem;display:flex;flex-direction:column;gap:1rem;position:relative}.service-card.featured{border-color:var(--red);background:rgba(190,0,17,.07)}.service-card .featured-badge{position:absolute;top:-12px;left:1.75rem;background:var(--red);color:var(--white);font-size:.7rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:.3rem .75rem;border-radius:var(--r-pill)}.service-card h3{font-family:var(--ff-display);font-size:1.2rem;font-weight:700;color:var(--white);margin:0}.service-price{font-family:var(--ff-display);font-size:2rem;font-weight:700;color:var(--yellow);line-height:1}.service-price span{font-size:1rem;font-weight:400;color:var(--text-muted-light);margin-left:.25rem}.service-stages{display:flex;flex-direction:column;gap:.4rem;margin-top:.25rem}.service-stage{font-size:.8rem;color:var(--text-muted-light);display:flex;gap:.5rem}.service-stage::before{content:'·';color:var(--yellow);font-weight:700;flex-shrink:0}.service-card p{font-size:.9rem;color:var(--text-muted-light);line-height:1.6;margin:0}.service-includes{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:.5rem}.service-includes li{font-size:.875rem;color:var(--text-muted-light);display:flex;gap:.6rem;align-items:flex-start}.service-includes li::before{content:'✓';color:#4ade80;font-weight:700;flex-shrink:0;margin-top:.1rem}.service-card a.service-cta{display:block;text-align:center;background:var(--red);color:var(--white);padding:.8rem 1.5rem;border-radius:var(--r-pill);font-size:.9rem;font-weight:600;text-decoration:none;transition:background .2s;margin-top:auto}.service-card a.service-cta:hover{background:var(--red-deep)}.service-card a.service-cta-outline{display:block;text-align:center;background:transparent;color:var(--white);border:1px solid rgba(255,255,255,.25);padding:.8rem 1.5rem;border-radius:var(--r-pill);font-size:.9rem;font-weight:600;text-decoration:none;transition:border-color .2s,color .2s;margin-top:auto}.service-card a.service-cta-outline:hover{border-color:var(--yellow);color:var(--yellow)}.step-row{display:flex;flex-direction:column;gap:0}.step-item{display:grid;grid-template-columns:3rem 1fr;gap:1rem;padding:1.25rem 0;border-bottom:1px solid rgba(255,255,255,.07)}.step-item:last-child{border-bottom:none}.step-num{width:3rem;height:3rem;border-radius:50%;background:var(--red);color:var(--white);font-family:var(--ff-display);font-size:1.1rem;font-weight:700;display:flex;align-items:center;justify-content:center;flex-shrink:0}.step-body h4{font-family:var(--ff-display);font-size:1rem;font-weight:600;color:var(--white);margin:0 0 .35rem}.step-body p{font-size:.9rem;color:var(--text-muted-light);margin:0;line-height:1.5}</style>
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://myspanishnlv.com/" },
-          { "@type": "ListItem", "position": 2, "name": "Services", "item": "https://myspanishnlv.com/services.html" }
-        ]
-      },
-      {
-        "@type": "WebPage",
-        "@id": "https://myspanishnlv.com/services.html#webpage",
-        "url": "https://myspanishnlv.com/services.html",
-        "name": "Spain NLV Services — Application, Renewal & Family | My Spanish NLV",
-        "description": "Managed Spain Non-Lucrative Visa services — application (€1,499), renewal (€699), family applications, and appeal support.",
-        "isPartOf": { "@id": "https://myspanishnlv.com/#website" },
-        "inLanguage": "en"
-      },
-      {
-        "@type": "LegalService",
-        "@id": "https://myspanishnlv.com/#service",
-        "name": "Spain Non-Lucrative Visa Application Service",
-        "description": "Managed Spain Non-Lucrative Visa application service — document preparation, certified translations, consulate liaison, and ongoing case management throughout the process.",
-        "provider": {
-          "@type": "Organization",
-          "name": "My Spanish NLV / Platinum Legal Spain",
-          "url": "https://myspanishnlv.com/"
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://myspanishnlv.com/"
         },
-        "offers": [
-          {
-            "@type": "Offer",
-            "name": "NLV New Application",
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Services",
+          "item": "https://myspanishnlv.com/services.html"
+        }
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://myspanishnlv.com/services.html#webpage",
+      "url": "https://myspanishnlv.com/services.html",
+      "name": "Spain NLV Services — Application, Renewal & Family | My Spanish NLV",
+      "description": "Managed Spain Non-Lucrative Visa services — application (€1,499), renewal (€699), family applications, and appeal support.",
+      "isPartOf": {
+        "@id": "https://myspanishnlv.com/#website"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "LegalService",
+      "@id": "https://myspanishnlv.com/#service",
+      "name": "Spain Non-Lucrative Visa Application Service",
+      "description": "Managed Spain Non-Lucrative Visa application service — document preparation, certified translations, consulate liaison, and ongoing case management throughout the process.",
+      "provider": {
+        "@type": "Organization",
+        "name": "My Spanish NLV / Platinum Legal Spain",
+        "url": "https://myspanishnlv.com/"
+      },
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "NLV New Application",
+          "price": "1499",
+          "priceCurrency": "EUR",
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
             "price": "1499",
-            "priceCurrency": "EUR",
-            "priceSpecification": {
-              "@type": "UnitPriceSpecification",
-              "price": "1499",
-              "priceCurrency": "EUR"
-            }
-          },
-          {
-            "@type": "Offer",
-            "name": "NLV Renewal",
-            "price": "699",
             "priceCurrency": "EUR"
           }
-        ]
-      },
-      {
-        "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "How much does it cost to apply for Spain's NLV?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Our managed NLV application service costs €1,499 in total, paid in three stages: €400 deposit to start, €400 before your application is submitted, and €699 when your visa is approved. There are no hidden fees. You also pay government application fees directly (the amount varies by consulate and nationality), which are separate from our service fee."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What does the managed NLV application service include?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Our service includes: an initial eligibility assessment, a dedicated immigration case manager, document review and preparation guidance, €80 towards certified translations per adult applicant included, consulate appointment support and guidance, application submission support, and ongoing updates via our client dashboard. Our specialists have processed hundreds of NLV applications and know exactly what each consulate expects."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can you help if my NLV application was refused?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes — our appeal service helps NLV applicants whose applications were refused. We review the refusal reason, advise on whether an appeal or a fresh application is the better route, and prepare the strongest possible case for reconsideration. Most refusals are on income or document grounds — both of which can often be addressed with proper preparation."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Do you handle NLV renewals?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes — our NLV renewal service costs €699 total (€299 + €400, government renewal fees included) and is done from within Spain. Renewals are submitted to the Spanish immigration authorities (not the consulate) and involve updated income evidence, a new health insurance certificate, and various other documents. Our specialists guide you through the process and ensure your renewal is submitted correctly and on time."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can you handle NLV applications for a whole family?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes — we offer family applications where one lead applicant and their dependants (spouse/partner and dependent children) apply together. All family members are covered in a single application. The income threshold increases by approximately €600/month per additional family member. Contact us for a family application quote."
-            }
+        },
+        {
+          "@type": "Offer",
+          "name": "NLV Renewal",
+          "price": "699",
+          "priceCurrency": "EUR"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How much does your NLV application service cost in total?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Our managed NLV application service costs €1,499 total, paid in three stages: €400 deposit to begin, €400 before your application is submitted to the consulate, and €699 when your visa is approved. There are no hidden fees. You also pay government application fees directly (the amount varies by consulate and nationality) — these are separate from our service fee and are paid to the Spanish government, not to us."
           }
-        ]
-      }
-    ]
-  }
-  </script>
+        },
+        {
+          "@type": "Question",
+          "name": "What does the managed service include?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Our service includes: initial eligibility assessment, a dedicated immigration case manager, a tailored document checklist for your consulate, document review and preparation guidance, translations (€80 per adult applicant), pre-submission application review, consulate appointment guidance, real-time dashboard tracking, and post-approval guidance on arriving and settling in Spain. The service is end-to-end — you are not left to figure anything out alone."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you help if my NLV application was already refused?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Our appeal service begins with a free review of your refusal notice. Most NLV refusals are on income evidence, document, or health insurance grounds — all of which are addressable. We advise whether a formal appeal (recurso) or a strengthened fresh application is the better route for your situation, then prepare the strongest possible case for reconsideration."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you handle NLV renewals?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes — our renewal service costs €699 total (€299 + €400, government renewal fees included) and covers the full renewal process from within Spain. Renewals are submitted to the Spanish immigration authorities (Oficina de Extranjería), not the consulate. You need updated income evidence, a new health insurance certificate, and current Padrón documentation. The renewal is typically for 2 years, with a further 2-year renewal available after that."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you handle applications for my whole family?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes — our family application service handles one lead applicant plus dependants (spouse/partner and dependent children) in a single coordinated application. All family members apply together and receive their visas together. The income threshold increases by approximately €600/month per additional family member. Contact us for a family application assessment and quote specific to your family size."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I have to attend the consulate in person?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Most consulates require you to attend in person to submit your application and provide biometrics (fingerprints and photograph). Some consulates permit applications to be submitted by post or courier for the document stage with in-person attendance only for biometrics. Your case manager advises on the exact requirements for your specific consulate. We provide full guidance on what to bring and what to expect at your appointment."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
   <link rel="stylesheet" href="/assets/nav-fit.css?v=1" />
   <link rel="stylesheet" href="/assets/site-chrome.css?v=2" />
 </head>
