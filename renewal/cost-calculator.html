@@ -42,7 +42,7 @@
       "@context": "https://schema.org",
       "@type": "WebPage",
       "name": "NLV Renewal Cost Calculator",
-      "description": "Calculate your total NLV renewal costs including service fees (government renewal fees included) and optional expenses.",
+      "description": "Calculate your total NLV renewal costs including service fees and optional expenses.",
       "publisher": {
         "@type": "Organization",
         "name": "My Spanish NLV"
@@ -164,13 +164,8 @@
                 </div>
 
                 <div class="cost-line">
-                    <span class="cost-label">Stage 2 Service Fee (one adult, payable at submission to Extranjería)</span>
+                    <span class="cost-label">Stage 2 Service Fee (one adult)</span>
                     <span class="cost-value"><span id="stage2Cost">€400</span></span>
-                </div>
-
-                <div class="cost-line">
-                    <span class="cost-label">Government Renewal Fees (× <span id="familyCount3">1</span>)</span>
-                    <span class="cost-value">Included</span>
                 </div>
 
                 <div class="cost-line" id="medicalLine" style="display: none;">
@@ -184,7 +179,7 @@
                 </div>
 
                 <div class="cost-line subtotal">
-                    <span class="cost-label"><strong>Service Fee Subtotal (government fees included)</strong></span>
+                    <span class="cost-label"><strong>Service Fee Subtotal</strong></span>
                     <span class="cost-value"><span id="subtotal">€699</span></span>
                 </div>
 
@@ -199,7 +194,7 @@
             </div>
 
             <div class="note">
-                <strong>Note:</strong> This calculator shows the cost of your renewal service, which includes the government renewal fees. It does NOT include:
+                <strong>Note:</strong> This calculator shows the cost of our renewal service. It does NOT include:
                 <ul style="margin: 0.5rem 0 0 1.25rem;">
                     <li>Translation or notarization services (if needed)</li>
                     <li>Travel to consulate</li>
@@ -214,8 +209,6 @@
         <h2>What's Included in the Cost</h2>
 
         <p><strong>Service Fees (€699 total):</strong> Our two-stage renewal service—assessment, documentation review, consulate liaison, appointment scheduling, and end-to-end case management through approval.</p>
-
-        <p><strong>Government Fees (included):</strong> The official renewal fee (tasa) is included in our service fee — you don't pay it separately.</p>
 
         <p><strong>Medical Certificate (€50-300, if required):</strong> Only needed if your age or consulate requirements mandate one. Costs vary based on where you get it (Spanish health system, private clinic, or from your home country).</p>
 
@@ -374,7 +367,7 @@
             document.getElementById('healthInsLabel').textContent = healthInsCost;
 
             // Update family count displays
-            document.getElementById('familyCount3').textContent = familySize;
+            const fc3 = document.getElementById('familyCount3'); if (fc3) fc3.textContent = familySize;
             document.getElementById('familyCount4').textContent = familySize;
 
             // Calculate costs
@@ -432,7 +425,6 @@
             summary += `Service Fees:\n`;
             summary += `Stage 1: ${stage1}\n`;
             summary += `Stage 2: ${stage2}\n`;
-            summary += `Government renewal fees: included\n`;
             if (hasMedical) {
                 summary += `Medical Certificate: €${medical}\n`;
             }
