@@ -122,11 +122,16 @@
 
             <div class="calculator-row">
                 <div class="form-group">
-                    <label for="familySize">اعضای خانواده‌ای که تمدید می‌کنند</label>
-                    <div class="range-wrapper">
-                        <input type="range" id="familySize" min="1" max="5" value="1" onchange="updateCalculator()">
-                        <span class="range-value" id="familySizeDisplay">1</span>
-                    </div>
+                    <label for="adults">بزرگسالانی که تمدید می‌کنند</label>
+                    <select id="adults" onchange="updateCalculator()">
+                        <option value="1" selected>1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option><option value="6">6</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="children">کودکانی که تمدید می‌کنند</label>
+                    <select id="children" onchange="updateCalculator()">
+                        <option value="0" selected>0</option><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option><option value="6">6</option>
+                    </select>
                 </div>
             </div>
 
@@ -149,6 +154,14 @@
                     <span class="cost-label"><strong>خدمات تمدید NLV</strong></span> <span class="cost-value"><span id="serviceFee">699 یورو</span></span>
                 </div>
 
+                <div class="cost-line">
+                    <span class="cost-label" id="firstLabel">پرداخت نخست، هنگام سفارش خدمات</span> <span class="cost-value"><span id="firstPayment">300 یورو</span></span>
+                </div>
+
+                <div class="cost-line">
+                    <span class="cost-label" id="finalLabel">پرداخت نهایی، پس از تأیید تمدید ویزا</span> <span class="cost-value"><span id="finalPayment">399 یورو</span></span>
+                </div>
+
                 <div class="cost-line" id="healthInsLine" style="display: none;">
                     <span class="cost-label">بیمه درمانی (حق بیمه سالانه‌ای که وارد کردید)</span> <span class="cost-value">€<span id="healthInsAnnual">0</span></span>
                 </div>
@@ -158,8 +171,8 @@
                 </div>
             </div>
 
-            <div class="note" id="familyQuote" style="display: none;">
-                <strong>همراه با خانواده تمدید می‌کنید؟</strong> هزینه‌های اعضای اضافی خانواده جداگانه اعلام می‌شود. <a href="https://dashboard.myspanishvisa.com/nlv-renewal" rel="noopener">برای استعلام هزینه تمدید خانوادگی با ما تماس بگیرید</a>.
+            <div class="note">
+                <strong>همراه با خانواده تمدید می‌کنید؟</strong> تمدید برای هر بزرگسال 699 یورو و برای هر کودک 450 یورو است. ارقام بالا با مبالغ کل و پرداخت‌هایی که داشبورد شما برای حداکثر 6 بزرگسال و 6 کودک نشان می‌دهد مطابقت دارند. <a href="https://dashboard.myspanishvisa.com/nlv-renewal" rel="noopener">تمدید خود را آغاز کنید</a>.
             </div>
 
             <div class="note">
@@ -177,14 +190,14 @@
 
         <h2>چه مواردی در هزینه گنجانده شده است</h2>
 
-        <p><strong>هزینه خدمات (در مجموع 699 یورو):</strong> هزینه خدمات تمدید NLV در مجموع 699 یورو است. هزینه اعضای اضافی خانواده به‌صورت جداگانه اعلام می‌شود.</p>
+        <p><strong>هزینه خدمات (699 یورو برای یک بزرگسال):</strong> هزینه خدمات تمدید NLV برای یک بزرگسال در مجموع 699 یورو است: 300 یورو هنگام سفارش خدمات و 399 یورو پس از تأیید تمدید ویزا. هر بزرگسال اضافی 699 یورو و هر کودک 450 یورو اضافه می‌کند: یک بزرگسال و یک کودک که با هم تمدید می‌کنند در مجموع 1,149 یورو (400 یورو هنگام سفارش خدمات و 749 یورو پس از تأیید تمدید ویزا).</p>
 
         <p><strong>بیمه درمانی (100 تا 400 یورو در ماه):</strong> هزینه جاری برای حفظ پوشش پیوسته‌ای که برای تمدید شما لازم است. بخشی از هزینه تمدید نیست — این هزینه معمول بیمه شماست.</p>
 
         <div class="cta-container">
             <h3>آماده شروع هستید؟</h3>
-            <p>بر اساس شرایط مشخص خود یک استعلام قیمت شخصی دریافت کنید.</p>
-            <a href="https://dashboard.myspanishvisa.com/nlv-renewal" class="cta-button">دریافت استعلام قیمت</a>
+            <p>داشبورد شما پیش از پرداخت، مبلغ کل و هر دو پرداخت خانوار شما را نشان می‌دهد.</p>
+            <a href="https://dashboard.myspanishvisa.com/nlv-renewal" class="cta-button">آغاز تمدید من</a>
         </div>
     
 <!-- Related Guides -->
@@ -316,39 +329,49 @@
 </div>
 
     <script>
-        // One adult: the NLV renewal service costs €699 in total.
-        // Fees for additional family members are quoted separately (never shown as a number).
+        // Renewal pricing (owner-confirmed 15 Dec 2026; matches dashboard.myspanishvisa.com/nlv-renewal
+        // for 1-6 adults and 0-6 children): €699 per adult and €450 per child.
+        // First payment (when engaging the service): €300 per adult + €100 per child.
+        // Final payment (after approval of the visa renewal): the remainder (€399 per adult + €350 per child).
         // Health insurance is added to the total only where the user has entered an amount.
-        const SERVICE_FEE = 699;
-        const FAMILY_TEXT = 'Family fees are quoted separately';
+        const ADULT_FEE = 699, CHILD_FEE = 450, ADULT_FIRST = 300, CHILD_FIRST = 100;
+        const eur = n => '€' + n.toLocaleString('en-GB');
 
-        function calcRenewal(familySize, includeIns, insRaw) {
-            const isFamily = familySize > 1;
+        function calcRenewal(adults, children, includeIns, insRaw) {
+            adults = Math.min(6, Math.max(1, adults | 0));
+            children = Math.min(6, Math.max(0, children | 0));
+            const service = ADULT_FEE * adults + CHILD_FEE * children;
+            const first = ADULT_FIRST * adults + CHILD_FIRST * children;
             const ins = parseFloat(insRaw);
             const hasIns = includeIns && insRaw !== '' && !isNaN(ins) && ins > 0;
+            const insAmt = hasIns ? Math.round(ins) : 0;
             return {
-                isFamily: isFamily,
+                adults: adults, children: children,
+                service: service, first: first, final: service - first,
                 hasIns: hasIns,
-                insAnnual: hasIns ? Math.round(ins).toLocaleString('en-GB') : null,
-                serviceText: isFamily ? FAMILY_TEXT : '€' + SERVICE_FEE,
-                totalText: isFamily ? FAMILY_TEXT : '€' + (SERVICE_FEE + (hasIns ? Math.round(ins) : 0)).toLocaleString('en-GB')
+                insAnnual: hasIns ? insAmt.toLocaleString('en-GB') : null,
+                serviceText: eur(service),
+                firstText: eur(first),
+                finalText: eur(service - first),
+                totalText: eur(service + insAmt)
             };
         }
 
         function readInputs() {
             return [
-                parseInt(document.getElementById('familySize').value, 10),
+                parseInt(document.getElementById('adults').value, 10),
+                parseInt(document.getElementById('children').value, 10),
                 document.getElementById('healthIns').checked,
                 document.getElementById('healthInsCost').value.trim()
             ];
         }
 
         function updateCalculator() {
-            const [familySize, includeIns, insRaw] = readInputs();
-            const r = calcRenewal(familySize, includeIns, insRaw);
-            document.getElementById('familySizeDisplay').textContent = familySize;
+            const [adults, children, includeIns, insRaw] = readInputs();
+            const r = calcRenewal(adults, children, includeIns, insRaw);
             document.getElementById('serviceFee').textContent = r.serviceText;
-            document.getElementById('familyQuote').style.display = r.isFamily ? 'block' : 'none';
+            document.getElementById('firstPayment').textContent = r.firstText;
+            document.getElementById('finalPayment').textContent = r.finalText;
             const insLine = document.getElementById('healthInsLine');
             if (r.hasIns) {
                 insLine.style.display = 'flex';
@@ -359,21 +382,24 @@
             document.getElementById('totalCost').textContent = r.totalText;
         }
 
-        function summaryText(familySize, r) {
-            let summary = `NLV Renewal Cost Summary\n`;
-            summary += `Family members: ${familySize}\n\n`;
-            summary += `NLV renewal service: ${r.serviceText}\n`;
+        function label(id) { return document.querySelector('label[for="' + id + '"]').textContent.trim(); }
+        function summaryText(r) {
+            let summary = document.querySelector('h1').textContent.trim() + '\n';
+            summary += label('adults') + ': ' + r.adults + '\n' + label('children') + ': ' + r.children + '\n\n';
+            summary += document.querySelector('.cost-line.subtotal .cost-label').textContent.trim() + ': ' + r.serviceText + '\n';
+            summary += document.getElementById('firstLabel').textContent.trim() + ': ' + r.firstText + '\n';
+            summary += document.getElementById('finalLabel').textContent.trim() + ': ' + r.finalText + '\n';
             if (r.hasIns) {
-                summary += `Health insurance (annual premium you entered): €${r.insAnnual}\n`;
+                summary += document.querySelector('#healthInsLine .cost-label').textContent.trim() + ': €' + r.insAnnual + '\n';
             }
-            summary += `\nEstimated total: ${r.totalText}\n\n`;
-            summary += `Source: https://myspanishnlv.com/renewal/cost-calculator.html`;
+            summary += '\n' + document.querySelector('.cost-line.total .cost-label').textContent.trim() + ': ' + r.totalText + '\n\n';
+            summary += location.href.split('#')[0];
             return summary;
         }
 
         function copyCostSummary() {
-            const [familySize, includeIns, insRaw] = readInputs();
-            const summary = summaryText(familySize, calcRenewal(familySize, includeIns, insRaw));
+            const [adults, children, includeIns, insRaw] = readInputs();
+            const summary = summaryText(calcRenewal(adults, children, includeIns, insRaw));
             navigator.clipboard.writeText(summary).then(() => {
                 alert('Cost summary copied to clipboard!');
             }).catch(() => {

@@ -122,11 +122,16 @@
 
             <div class="calculator-row">
                 <div class="form-group">
-                    <label for="familySize">أفراد العائلة الذين يجدّدون</label>
-                    <div class="range-wrapper">
-                        <input type="range" id="familySize" min="1" max="5" value="1" onchange="updateCalculator()">
-                        <span class="range-value" id="familySizeDisplay">1</span>
-                    </div>
+                    <label for="adults">البالغون الذين يجدّدون</label>
+                    <select id="adults" onchange="updateCalculator()">
+                        <option value="1" selected>1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option><option value="6">6</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="children">الأطفال الذين يجدّدون</label>
+                    <select id="children" onchange="updateCalculator()">
+                        <option value="0" selected>0</option><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option><option value="6">6</option>
+                    </select>
                 </div>
             </div>
 
@@ -149,6 +154,14 @@
                     <span class="cost-label"><strong>خدمة تجديد NLV</strong></span> <span class="cost-value"><span id="serviceFee">699 يورو</span></span>
                 </div>
 
+                <div class="cost-line">
+                    <span class="cost-label" id="firstLabel">الدفعة الأولى، عند التعاقد على الخدمة</span> <span class="cost-value"><span id="firstPayment">€300</span></span>
+                </div>
+
+                <div class="cost-line">
+                    <span class="cost-label" id="finalLabel">الدفعة الأخيرة، بعد الموافقة على تجديد التأشيرة</span> <span class="cost-value"><span id="finalPayment">€399</span></span>
+                </div>
+
                 <div class="cost-line" id="healthInsLine" style="display: none;">
                     <span class="cost-label">التأمين الصحي (القسط السنوي الذي أدخلته)</span> <span class="cost-value">€<span id="healthInsAnnual">0</span></span>
                 </div>
@@ -158,8 +171,8 @@
                 </div>
             </div>
 
-            <div class="note" id="familyQuote" style="display: none;">
-                <strong>هل تجدّد مع عائلتك؟</strong> تُسعَّر رسوم أفراد العائلة الإضافيين بشكل منفصل. <a href="https://dashboard.myspanishvisa.com/nlv-renewal" rel="noopener">تواصل معنا للحصول على عرض سعر لتجديد عائلي</a>.
+            <div class="note">
+                <strong>هل تجدّد مع عائلتك؟</strong> يبلغ التجديد 699 يورو لكل شخص بالغ و450 يورو لكل طفل. تطابق الأرقام أعلاه الإجماليات والدفعات المعروضة في لوحة التحكم لما يصل إلى 6 بالغين و6 أطفال. <a href="https://dashboard.myspanishvisa.com/nlv-renewal" rel="noopener">ابدأ تجديدك</a>.
             </div>
 
             <div class="note">
@@ -177,14 +190,14 @@
 
         <h2>ما تشمله التكلفة</h2>
 
-        <p><strong>رسوم الخدمة (699 يورو إجمالًا):</strong> تبلغ تكلفة خدمة تجديد تأشيرة NLV إجمالًا 699 يورو. تُحدَّد رسوم أفراد العائلة الإضافيين بشكل منفصل.</p>
+        <p><strong>رسوم الخدمة (699 يورو لشخص بالغ واحد):</strong> تبلغ تكلفة خدمة تجديد تأشيرة NLV إجمالًا 699 يورو لشخص بالغ واحد: 300 يورو عند التعاقد على الخدمة و399 يورو بعد الموافقة على تجديد التأشيرة. يضيف كل شخص بالغ إضافي 699 يورو وكل طفل 450 يورو: شخص بالغ وطفل واحد يجدّدان معًا بإجمالي 1,149 يورو (400 يورو عند التعاقد على الخدمة و749 يورو بعد الموافقة على تجديد التأشيرة).</p>
 
         <p><strong>التأمين الصحي (100-400 يورو شهريًا):</strong> تكلفة مستمرة للحفاظ على التغطية المتواصلة المطلوبة لتجديدك. وهي ليست جزءًا من رسوم التجديد — بل نفقة تأمينك المعتادة.</p>
 
         <div class="cta-container">
             <h3>مستعد للبدء؟</h3>
-            <p>احصل على عرض سعر مخصّص بناءً على وضعك المحدد.</p>
-            <a href="https://dashboard.myspanishvisa.com/nlv-renewal" class="cta-button">احصل على عرض السعر</a>
+            <p>تعرض لوحة التحكم الإجمالي والدفعتين الخاصتين بأسرتك قبل أن تدفع.</p>
+            <a href="https://dashboard.myspanishvisa.com/nlv-renewal" class="cta-button">ابدأ تجديدي</a>
         </div>
     
 <!-- Related Guides -->
@@ -316,39 +329,49 @@
 </div>
 
     <script>
-        // One adult: the NLV renewal service costs €699 in total.
-        // Fees for additional family members are quoted separately (never shown as a number).
+        // Renewal pricing (owner-confirmed 15 Dec 2026; matches dashboard.myspanishvisa.com/nlv-renewal
+        // for 1-6 adults and 0-6 children): €699 per adult and €450 per child.
+        // First payment (when engaging the service): €300 per adult + €100 per child.
+        // Final payment (after approval of the visa renewal): the remainder (€399 per adult + €350 per child).
         // Health insurance is added to the total only where the user has entered an amount.
-        const SERVICE_FEE = 699;
-        const FAMILY_TEXT = 'Family fees are quoted separately';
+        const ADULT_FEE = 699, CHILD_FEE = 450, ADULT_FIRST = 300, CHILD_FIRST = 100;
+        const eur = n => '€' + n.toLocaleString('en-GB');
 
-        function calcRenewal(familySize, includeIns, insRaw) {
-            const isFamily = familySize > 1;
+        function calcRenewal(adults, children, includeIns, insRaw) {
+            adults = Math.min(6, Math.max(1, adults | 0));
+            children = Math.min(6, Math.max(0, children | 0));
+            const service = ADULT_FEE * adults + CHILD_FEE * children;
+            const first = ADULT_FIRST * adults + CHILD_FIRST * children;
             const ins = parseFloat(insRaw);
             const hasIns = includeIns && insRaw !== '' && !isNaN(ins) && ins > 0;
+            const insAmt = hasIns ? Math.round(ins) : 0;
             return {
-                isFamily: isFamily,
+                adults: adults, children: children,
+                service: service, first: first, final: service - first,
                 hasIns: hasIns,
-                insAnnual: hasIns ? Math.round(ins).toLocaleString('en-GB') : null,
-                serviceText: isFamily ? FAMILY_TEXT : '€' + SERVICE_FEE,
-                totalText: isFamily ? FAMILY_TEXT : '€' + (SERVICE_FEE + (hasIns ? Math.round(ins) : 0)).toLocaleString('en-GB')
+                insAnnual: hasIns ? insAmt.toLocaleString('en-GB') : null,
+                serviceText: eur(service),
+                firstText: eur(first),
+                finalText: eur(service - first),
+                totalText: eur(service + insAmt)
             };
         }
 
         function readInputs() {
             return [
-                parseInt(document.getElementById('familySize').value, 10),
+                parseInt(document.getElementById('adults').value, 10),
+                parseInt(document.getElementById('children').value, 10),
                 document.getElementById('healthIns').checked,
                 document.getElementById('healthInsCost').value.trim()
             ];
         }
 
         function updateCalculator() {
-            const [familySize, includeIns, insRaw] = readInputs();
-            const r = calcRenewal(familySize, includeIns, insRaw);
-            document.getElementById('familySizeDisplay').textContent = familySize;
+            const [adults, children, includeIns, insRaw] = readInputs();
+            const r = calcRenewal(adults, children, includeIns, insRaw);
             document.getElementById('serviceFee').textContent = r.serviceText;
-            document.getElementById('familyQuote').style.display = r.isFamily ? 'block' : 'none';
+            document.getElementById('firstPayment').textContent = r.firstText;
+            document.getElementById('finalPayment').textContent = r.finalText;
             const insLine = document.getElementById('healthInsLine');
             if (r.hasIns) {
                 insLine.style.display = 'flex';
@@ -359,21 +382,24 @@
             document.getElementById('totalCost').textContent = r.totalText;
         }
 
-        function summaryText(familySize, r) {
-            let summary = `NLV Renewal Cost Summary\n`;
-            summary += `Family members: ${familySize}\n\n`;
-            summary += `NLV renewal service: ${r.serviceText}\n`;
+        function label(id) { return document.querySelector('label[for="' + id + '"]').textContent.trim(); }
+        function summaryText(r) {
+            let summary = document.querySelector('h1').textContent.trim() + '\n';
+            summary += label('adults') + ': ' + r.adults + '\n' + label('children') + ': ' + r.children + '\n\n';
+            summary += document.querySelector('.cost-line.subtotal .cost-label').textContent.trim() + ': ' + r.serviceText + '\n';
+            summary += document.getElementById('firstLabel').textContent.trim() + ': ' + r.firstText + '\n';
+            summary += document.getElementById('finalLabel').textContent.trim() + ': ' + r.finalText + '\n';
             if (r.hasIns) {
-                summary += `Health insurance (annual premium you entered): €${r.insAnnual}\n`;
+                summary += document.querySelector('#healthInsLine .cost-label').textContent.trim() + ': €' + r.insAnnual + '\n';
             }
-            summary += `\nEstimated total: ${r.totalText}\n\n`;
-            summary += `Source: https://myspanishnlv.com/renewal/cost-calculator.html`;
+            summary += '\n' + document.querySelector('.cost-line.total .cost-label').textContent.trim() + ': ' + r.totalText + '\n\n';
+            summary += location.href.split('#')[0];
             return summary;
         }
 
         function copyCostSummary() {
-            const [familySize, includeIns, insRaw] = readInputs();
-            const summary = summaryText(familySize, calcRenewal(familySize, includeIns, insRaw));
+            const [adults, children, includeIns, insRaw] = readInputs();
+            const summary = summaryText(calcRenewal(adults, children, includeIns, insRaw));
             navigator.clipboard.writeText(summary).then(() => {
                 alert('Cost summary copied to clipboard!');
             }).catch(() => {
