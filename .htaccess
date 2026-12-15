@@ -74,6 +74,10 @@ RewriteRule ^blog/what-is-iprem-spain-nlv(?:\.html|/)?$ /requirements/income-req
 RewriteRule ^blog/what-is-spain-non-lucrative-visa-complete-2026-guide(?:\.html|/)?$ /what-is-nlv.html [R=301,L]
 RewriteRule ^blog/who-can-apply-spain-nlv-eligibility-2026(?:\.html|/)?$ /requirements.html [R=301,L]
 
+# Padron consolidation (owner D2, 15 Dec 2026): NLV padron post merged into the empadronamiento guide.
+# Matches the accented slug decoded (bytes C3 B3), still percent-encoded, or typed without the accent.
+RewriteRule ^blog/spain-nlv-padr(?:\xc3\xb3|%[cC]3%[bB]3|o)n-registration-requirements(?:\.html|/)?$ /application-process/empadronamiento-after-arrival.html [R=301,L]
+
 # ─── Canonical URL format: pages live at /path.html ──────────
 # index.html is served at its directory URL (/ , /blog/ …)
 RewriteCond %{THE_REQUEST} \s/+((?:[^\s?]*/)?)index\.html[\s?]
